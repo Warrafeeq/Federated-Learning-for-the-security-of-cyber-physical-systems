@@ -1,0 +1,13 @@
+tensorflow-federated>=0.20.0
+torch>=1.12.0
+numpy>=1.21.0
+pandas>=1.3.0
+scikit-learn>=1.0.0
+matplotlib>=3.5.0
+seaborn>=0.11.0
+paho-mqtt>=1.6.0
+cryptography>=3.4.0
+grpcio>=1.40.0
+docker>=5.0.0
+kubernetes>=18.0.0
+prometheus-client>=0.12.0
